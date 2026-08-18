@@ -6,9 +6,8 @@
   const functionBaseUrl = `${supabaseUrl}/functions/v1`;
   const anonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJIUzI1NiIsInJlZiI6Imh6bGFqcHR6c3NjbXpqYmxvZGdiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODYwNjkwMzYsImV4cCI6MjEwMTY0NTAzNn0.Ofy5NoT_s-rXSOea1EITikiH8-iWjkHan0ky_7UeNTQ";
 
-  // CLOUD / LOCAL KEYGEN SERVER URL
-  // Replace with your Render/Vercel URL when deployed (e.g. "https://urban-extention.onrender.com")
-  const KEYGEN_SERVER_URL = globalThis.__ULTRAX_CUSTOM_SERVER_URL || "http://localhost:3000";
+  // CLOUD KEYGEN SERVER URL
+  const KEYGEN_SERVER_URL = globalThis.__ULTRAX_CUSTOM_SERVER_URL || "https://urban-extention.onrender.com";
   globalThis.__ULTRAX_KEYGEN_SERVER_URL = KEYGEN_SERVER_URL;
 
   globalThis.__ULTRAX_SUPABASE_PROJECT_REF = projectRef;

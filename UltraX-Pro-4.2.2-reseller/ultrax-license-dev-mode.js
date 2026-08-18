@@ -6,7 +6,7 @@
 (function ultraXLicenseEngine() {
   "use strict";
 
-  const DEFAULT_KEYGEN_SERVER = (typeof globalThis !== "undefined" && (globalThis.__ULTRAX_KEYGEN_SERVER_URL || globalThis.__ULTRAX_CUSTOM_SERVER_URL)) || "http://localhost:3000";
+  const DEFAULT_KEYGEN_SERVER = (typeof globalThis !== "undefined" && (globalThis.__ULTRAX_KEYGEN_SERVER_URL || globalThis.__ULTRAX_CUSTOM_SERVER_URL)) || "https://urban-extention.onrender.com";
   const KEYGEN_ENDPOINT = `${DEFAULT_KEYGEN_SERVER}/api/validate-key`;
 
   // Capture original native fetch before any patching to prevent recursion
