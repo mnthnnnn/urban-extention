@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>UltraX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="panel.css" />
+    <link rel="stylesheet" href="method-selector.css" />
+    <link rel="stylesheet" href="ultrax-purple-theme.css" />
+    <link rel="stylesheet" href="ultrax-intro-fullscreen.css" />
+    <link rel="stylesheet" href="ultrax-whatsapp-panel.css" />
+    <link rel="stylesheet" href="ultrax-method-tutorial.css" />
+    <link rel="stylesheet" href="ultrax-direct-chat.css" />
+    <link rel="stylesheet" href="ultrax-responsive.css" />
+    <link rel="stylesheet" href="ultrax-suggestions-fix.css" />
+    <link rel="stylesheet" href="ios-extension-theme.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="ultrax-intro" class="ultrax-intro" style="display:none!important;opacity:0!important;visibility:hidden!important;" data-ultrax-i18n-static></div>
+      <div id="screen-license" class="screen" style="display: none">
+        <div class="license-page">
+          <div class="license-topbar">
+            <div class="license-logo-row">
+              <img src="icons/icon48.png" class="topbar-icon" alt="UltraX" />
+              <span class="topbar-name">UltraX</span>
+            </div>
+            <div class="license-topbar-actions">
+              <div
+                id="license-language-slot"
+                class="license-language-slot"
+              ></div>
+              <div class="topbar-badge">● PRO</div>
+            </div>
+          </div>
+          <div class="license-hero">
+            <img src="assets/ultrax-hero.jpg" class="hero-img" alt="UltraX" />
+            <div class="hero-glow"></div>
+            <div class="hero-access-chip"><span></span> Secure access</div>
+          </div>
+          <div class="license-card">
+            <div class="license-card-header">
+              <div class="license-card-logo-row">
+                <div class="card-icon-shell">
+                  <img src="icons/icon48.png" class="card-icon" alt="" />
+                </div>
+                <div class="card-brand-copy">
+                  <span class="card-title">UltraX <strong>PRO</strong></span>
+                  <small>Lovable Intelligence Suite</small>
+                </div>
+              </div>
+              <div class="premium-badge">PREMIUM</div>
+            </div>
+            <div class="license-welcome">
+              <span class="license-eyebrow">IDENTIFICAÇÃO SEGURA</span>
+              <h2>Bem-vindo de volta</h2>
+              <p>
+                Informe sua licença UltraX para acessar seu ambiente
+                inteligente.
+              </p>
+            </div>
+            <label class="license-field-label" for="license-input"
+              >Chave de licença</label
+            >
+            <div class="license-input-wrap">
+              <span class="input-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <rect x="5" y="10" width="14" height="10" rx="3"></rect>
+                  <path d="M8 10V7a4 4 0 118 0v3"></path>
+                </svg>
+              </span>
+              <input
+                id="license-input"
+                type="text"
+                class="license-input"
+                placeholder="XXXXX-XXXXX-XXXXX-XXXXX"
+                autocomplete="off"
+                spellcheck="false"
+                autofocus
+              />
+            </div>
+            <div
+              id="license-status"
+              class="license-status"
+              style="display: none"
+            ></div>
+            <button id="btn-activate" class="btn-activate">
+              <span class="btn-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12 3l7 3v5c0 4.6-2.8 8.1-7 10-4.2-1.9-7-5.4-7-10V6l7-3z"
+                  ></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </span>
+              <span id="btn-activate-text">Ativar Licença</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <div class="secure-row">
+              <span class="secure-dot"></span>
+              <span class="secure-text"
+                >Sessão protegida e vinculada ao seu dispositivo</span
+              >
+            </div>
+          </div>
+          <div class="license-footer">
+            <span>UltraX PRO</span> <i></i> <span>Lovable Unlimited</span>
+            <i></i> <span id="extension-version">v4.2.2</span>
+          </div>
+        </div>
+      </div>
+      <div id="screen-main" class="screen" style="display: none">
+        <div id="admin-broadcast-banner" class="admin-broadcast-banner" style="display:none;"></div>
+        <div class="panel-layout">
+          <aside class="sidebar" id="sidebar">
+            <div class="sidebar-top">
+              <img src="icons/icon48.png" class="sidebar-logo" alt="UltraX" />
+            </div>
+          <nav class="sidebar-nav">
+              <button class="nav-btn active" data-tip="Chat" id="nav-chat">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"
+                  />
+                </svg>
+              </button>
+              <button
+                class="nav-btn"
+                data-tip="Configurações"
+                id="nav-settings"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="3" />
+                  <path
+                    d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"
+                  />
+                </svg>
+              </button>
+              <button class="nav-btn" data-tip="Ferramentas" id="nav-tools">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"
+                  />
+                </svg>
+              </button>
+              <button class="nav-btn" data-tip="Favoritos" id="nav-fav">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  />
+                </svg>
+              </button>
+              <button class="nav-btn" data-tip="Enviar Projeto" id="nav-send">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+              <button class="nav-btn" data-tip="Publicar" id="nav-publish">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="16 16 12 12 8 16" />
+                  <line x1="12" y1="12" x2="12" y2="21" />
+                  <path d="M20.39 18.39A5 5 0 0018 9h-1.26A8 8 0 103 16.3" />
+                </svg>
+              </button>
+              <button class="nav-btn" data-tip="Baixar" id="nav-download">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="8 17 12 21 16 17" />
+                  <line x1="12" y1="12" x2="12" y2="21" />
+                  <path d="M20.88 18.09A5 5 0 0018 9h-1.26A8 8 0 103 16.3" />
+                </svg>
+              </button>
+              <button class="nav-btn" data-tip="Reset" id="nav-reset">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="23 4 23 10 17 10" />
+                  <path d="M20.49 15a9 9 0 11-2.12-9.36L23 10" />
+                </svg>
+              </button>
+            <button
+              class="nav-btn"
+              data-tip="WhatsApp"
+              id="nav-whatsapp"
+              aria-label="WhatsApp"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M20.5 11.6A8.5 8.5 0 0 1 7.9 19l-4.4 1.2 1.2-4.3A8.5 8.5 0 1 1 20.5 11.6Z"
+                />
+                <path
+                  d="M8.2 7.8c.3-.3.6-.3.8.1l1 2c.1.3 0 .6-.3.8l-.7.6c.8 1.7 2 2.8 3.7 3.6l.6-.8c.2-.2.5-.3.8-.2l2 .9c.4.2.5.5.3.9-.4.9-1.2 1.5-2.2 1.5-3.5-.2-7.5-4.1-7.7-7.6 0-.8.6-1.5 1.7-1.8Z"
+                />
+              </svg>
+            </button>
+            <button
+              class="nav-btn"
+              data-tip="Sugestões do Lovable"
+              id="nav-suggestions"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M9 18h6" />
+                  <path d="M10 22h4" />
+                  <path
+                    d="M8.5 14.5A6 6 0 1 1 15.5 14.5C14.6 15.2 14 16.1 14 17h-4c0-.9-.6-1.8-1.5-2.5Z"
+                  />
+                  <path d="M12 2V1" />
+                  <path d="m4.9 4.9-.7-.7" />
+                  <path d="m19.8 4.2-.7.7" />
+                </svg>
+              </button>
+              <button
+                class="nav-btn nav-tutorial"
+                data-tip="Tutorial dos métodos"
+                id="nav-method-tutorial"
+                aria-label="Tutorial de como usar os métodos"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M9.8 9a2.4 2.4 0 1 1 3.4 2.2c-.8.4-1.2.9-1.2 1.8" />
+                  <path d="M12 17h.01" />
+                </svg>
+              </button>
+              <button
+                class="nav-btn mask-enabled"
+                data-tip="Desativar mascaramento do chat"
+                id="nav-mask-toggle"
+                aria-pressed="true"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6Z" />
+                  <circle cx="12" cy="12" r="2.5" />
+                  <path class="mask-toggle-slash" d="m4 4 16 16" />
+                </svg>
+              </button>
+            </nav>
+            <div class="sidebar-bottom">
+              <button
+                class="nav-btn nav-danger"
+                data-tip="Sair"
+                id="nav-logout"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4" />
+                  <polyline points="16 17 21 12 16 7" />
+                  <line x1="21" y1="12" x2="9" y2="12" />
+                </svg>
+              </button>
+            </div>
+          </aside>
+          <main class="main-area">
+            <header class="panel-header">
+              <div class="header-left">
+                <img src="icons/icon48.png" class="header-icon" alt="" />
+                <span class="header-title">UltraX <strong>PRO</strong></span>
+              </div>
+              <div class="panel-header-actions">
+                <div id="main-language-slot" class="main-language-slot"></div>
+                <div
+                  id="access-badge"
+                  class="access-badge"
+                  style="display: none"
+                ></div>
+              </div>
+            </header>
+            <div class="hero-section">
+              <div
+                id="panel-king-animated"
+                class="panel-king-animated king-resting"
+                role="img"
+                aria-label="UltraX King"
+              ></div>
+              <div class="hero-overlay"></div>
+              <div class="hero-text-over">
+                <div class="hero-brand">UltraX</div>
+                <div class="hero-sub">AI Coding Assistant</div>
+              </div>
+            </div>
+            <div id="context-bar" class="context-bar" style="display: none">
+              <span id="ctx-project" class="ctx-item"></span>
+              <span id="ctx-workspace" class="ctx-item dim"></span>
+            </div>
+            <div class="chat-area" id="chat-area">
+              <div class="chat-empty" id="chat-empty">
+                <div class="empty-icon">✦</div>
+                <div class="empty-text">
+                  Digite um comando para o Lovable...
+                </div>
+              </div>
+            </div>
+            <footer class="input-footer">
+              <div class="input-top-row">
+                <span class="input-label">MENSAGEM</span>
+                <div class="method-selector-group">
+                  <label for="method-select" class="method-label">Modo:</label>
+                  <select id="method-select" class="method-select">
+                    <option value="turbo" selected>⚡ UltraX Turbo</option>
+                    <option value="deep_think">🧠 Deep Think</option>
+                    <option value="debug_refactor">🛠️ Bug Fix & Debug</option>
+                    <option value="creative_ui">🎨 Creative UI & Design</option>
+                  </select>
+                </div>
+                <button class="btn-ai-optimize" id="btn-ai-optimize" disabled>
+                  <span class="ai-spark">✦</span> Otimizar com IA
+                </button>
+              </div>
+              <div class="input-row">
+                <button
+                  type="button"
+                  class="input-icon-btn"
+                  id="btn-attach"
+                  title="Anexar arquivo"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="18"
+                    height="18"
+                  >
+                    <path
+                      d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="input-icon-btn btn-mic"
+                  id="btn-mic"
+                  title="Usar microfone"
+                  aria-label="Usar microfone"
+                  aria-pressed="false"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="18"
+                    height="18"
+                  >
+                    <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                    <path d="M5 10a7 7 0 0014 0M12 17v4M8 21h8"></path>
+                  </svg>
+                </button>
+                <textarea
+                  id="msg-input"
+                  class="msg-input"
+                  placeholder="Escreva seu comando..."
+                  rows="1"
+                ></textarea>
+                <button class="btn-send" id="btn-send" disabled>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    width="18"
+                    height="18"
+                  >
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </button>
+              </div>
+              <div
+                id="mic-status"
+                class="mic-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+              <input
+                type="file"
+                id="file-input"
+                accept="*/*"
+                multiple
+                hidden
+              />
+              <div id="attached-files" class="attached-files"></div>
+              <div class="footer-powered">
+                Powered by UltraX PRO &bull; Premium Edition
+              </div>
+            </footer>
+          </main>
+        </div>
+      </div>
+      <div id="toast-container" class="toast-container"></div>
+      <div id="ultrax-method-tutorial" class="ultrax-tutorial-overlay" hidden data-ultrax-i18n-static>
+        <section class="ultrax-tutorial-modal" role="dialog" aria-modal="true" aria-labelledby="ultrax-tutorial-title">
+          <button type="button" id="ultrax-tutorial-close" class="ultrax-tutorial-close" aria-label="Fechar tutorial">×</button>
+          <div class="ultrax-tutorial-icon">?</div>
+          <span class="ultrax-tutorial-kicker">GUIA RÁPIDO</span>
+          <h2 id="ultrax-tutorial-title">Tutorial de como usar os métodos</h2>
+          <div class="ultrax-tutorial-alert">
+            <strong>USE PRIMEIRO O MÉTODO PREMIUM</strong>
+            <span>UltraX Mode é o método padrão. Mantenha-o selecionado para uso normal.</span>
+          </div>
+          <ol class="ultrax-tutorial-steps">
+            <li><b>UltraX Mode</b><span>Use para criar, editar e publicar projetos no Lovable sem limites.</span></li>
+            <li><b>Confirmação</b><span>Aguarde a confirmação do servidor antes de enviar novamente.</span></li>
+          </ol>
+          <div class="ultrax-tutorial-limit">
+            <strong>MODO ILIMITADO</strong>
+            <p>O <b>UltraX Mode</b> oferece acesso completo a todas as funções da extensão.</p>
+          </div>
+          <button type="button" id="ultrax-tutorial-understood" class="ultrax-tutorial-understood">Entendi — usar UltraX Mode</button>
+        </section>
+      </div>
+    </div>
+    <script src="ultrax-config.js"></script>
+    <script src="ultrax-license-dev-mode.js"></script>
+    <script src="ultrax-world-i18n.js"></script>
+    <script src="ultrax-download-integrity-guard.js"></script>
+    <script src="method-selector.js"></script>
+    <script src="ultrax-method-fetch-router.js"></script>
+    <script src="panel.js"></script>
+    <script src="ultrax-send-message-patch.js"></script>
+    <script src="ultrax-create-project-panel.js"></script>
+    <script src="ultrax-create-project-fix.js"></script>
+    <script src="ultrax-watermark-panel-button.js"></script>
+    <script src="ultrax-watermark-visual-mode-fix.js"></script>
+    <script src="ultrax-whatsapp-panel.js"></script>
+    <script src="ultrax-method-tutorial.js"></script>
+    <script src="ultrax-prompt-optimizer.js"></script>
+    <script src="ultrax-suggestions-fix.js"></script>
+    <script src="ultrax-new-ui-i18n.js"></script>
+    <script src="ultrax-language-selector.js"></script>
+    <script>
+      (function ensurePanelOpensImmediately() {
+        function showScreen() {
+          const screenLicense = document.getElementById("screen-license");
+          const screenMain = document.getElementById("screen-main");
+          if (!screenLicense || !screenMain) return;
+
+          // If neither is visible, check license and display appropriate screen
+          if (screenLicense.style.display === "none" && screenMain.style.display === "none") {
+            try {
+              chrome.storage?.local?.get(["license_key", "license_info", "expires_at"], (stored) => {
+                const key = stored?.license_key;
+                const exp = Date.parse(stored?.expires_at || "");
+                if (key && (isNaN(exp) || exp > Date.now())) {
+                  screenMain.style.display = "flex";
+                  screenLicense.style.display = "none";
+                } else {
+                  screenLicense.style.display = "flex";
+                  screenMain.style.display = "none";
+                }
+              });
+            } catch (e) {
+              screenLicense.style.display = "flex";
+            }
+          }
+        }
+
+    <!-- ULTRAX LICENSE EXPIRY & RENEWAL MODAL (5h, 2h, 30m, 5m Alerts) -->
+    <div id="ultrax-expiry-modal" class="ultrax-expiry-modal-overlay" style="display: none;">
+      <div class="ultrax-expiry-modal-box">
+        <button type="button" class="btn-expiry-close-icon" id="btn-expiry-close-icon" title="Fechar">&times;</button>
+        <div class="expiry-glow-ring" id="expiry-glow-ring">
+          <span class="expiry-modal-icon" id="expiry-modal-icon">⏳</span>
+        </div>
+        <div class="expiry-urgency-tag" id="expiry-urgency-tag">AVISO DE EXPIRAÇÃO</div>
+        <h3 class="expiry-modal-title" id="expiry-modal-title">Sua licença expira em 5 horas</h3>
+        <p class="expiry-modal-desc" id="expiry-modal-desc">
+          Seu acesso ao UltraX Pro terminará em breve. Entre em contato com seu revendedor ou administrador para estender seu plano sem interrupções.
+        </p>
+
+        <div class="expiry-countdown-card">
+          <div class="countdown-label">TEMPO RESTANTE</div>
+          <div class="countdown-timer" id="expiry-countdown-val">04:59:45</div>
+        </div>
+
+        <div class="expiry-key-pill">
+          <span class="key-pill-label">Sua Chave:</span>
+          <span class="key-pill-code" id="expiry-key-display">UXPRO-XXXX-XXXX</span>
+          <button type="button" class="btn-copy-key-pill" id="btn-copy-expiry-key" title="Copiar Chave">📋 Copiar</button>
+        </div>
+
+        <div class="expiry-modal-actions">
+          <button type="button" class="btn-expiry-whatsapp" id="btn-expiry-whatsapp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.5 11.6A8.5 8.5 0 0 1 7.9 19l-4.4 1.2 1.2-4.3A8.5 8.5 0 1 1 20.5 11.6Z"/><path d="M8.2 7.8c.3-.3.6-.3.8.1l1 2c.1.3 0 .6-.3.8l-.7.6c.8 1.7 2 2.8 3.7 3.6l.6-.8c.2-.2.5-.3.8-.2l2 .9c.4.2.5.5.3.9-.4.9-1.2 1.5-2.2 1.5-3.5-.2-7.5-4.1-7.7-7.6 0-.8.6-1.5 1.7-1.8Z" fill="#fff"/></svg>
+            Renovar / Contatar Suporte
+          </button>
+          <button type="button" class="btn-expiry-dismiss" id="btn-expiry-dismiss">Lembrar Mais Tarde</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

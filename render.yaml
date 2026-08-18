@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ultrax-keygen-server
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: "node keygen-server/server.js"
+    envVars:
+      - key: NODE_ENV
+        value: production

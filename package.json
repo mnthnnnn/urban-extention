@@ -1,0 +1,17 @@
+{
+  "name": "ultrax-pro-keygen",
+  "version": "4.2.2",
+  "description": "UltraX Pro Key Generator & License Management Server",
+  "main": "keygen-server/server.js",
+  "scripts": {
+    "start": "node keygen-server/server.js",
+    "server": "node keygen-server/server.js",
+    "test": "node keygen-server/test-suite.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["keygen", "ultrax-pro", "license-server", "lovable"],
+  "author": "UltraX Pro Team",
+  "license": "ISC"
+}

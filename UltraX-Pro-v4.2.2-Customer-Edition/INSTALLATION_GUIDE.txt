@@ -1,0 +1,41 @@
+========================================================================
+             🚀 ULTRAX PRO v4.2.2 - INSTALLATION GUIDE 🚀
+========================================================================
+
+Thank you for your purchase! Follow these simple steps to install
+the UltraX Pro extension on Google Chrome, Brave, Edge, or Opera:
+
+------------------------------------------------------------------------
+STEP 1: OPEN EXTENSIONS PAGE
+------------------------------------------------------------------------
+1. Open Google Chrome (or your Chromium browser).
+2. In the address bar, type:
+   chrome://extensions
+   and press Enter.
+
+------------------------------------------------------------------------
+STEP 2: ENABLE DEVELOPER MODE
+------------------------------------------------------------------------
+1. In the top-right corner of the Extensions page, turn ON the switch:
+   [Developer mode] (located in the top-right corner).
+
+------------------------------------------------------------------------
+STEP 3: LOAD THE EXTENSION
+------------------------------------------------------------------------
+1. Click the button in the top-left:
+   [Load unpacked] (or 'Carregar sem compactação')
+2. Browse and select this extracted folder:
+   'UltraX-Pro-v4.2.2-Customer-Edition'
+3. The UltraX Pro extension will now appear in your browser!
+
+------------------------------------------------------------------------
+STEP 4: ACTIVATE YOUR LICENSE
+------------------------------------------------------------------------
+1. Click the Extensions icon (puzzle piece) in your browser toolbar.
+2. Pin UltraX Pro to your toolbar for quick access.
+3. Click UltraX Pro to open the panel.
+4. Enter the License Key provided by your reseller / seller.
+5. Click 'Ativar Licença' (Activate License).
+
+Enjoy unlimited Lovable superpowers! 🚀
+========================================================================

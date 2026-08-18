@@ -1,0 +1,175 @@
+/* ===== Method Selector Styles ===== */
+
+.method-selector-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: rgba(34, 197, 94, 0.06);
+  border: 1px solid rgba(34, 197, 94, 0.15);
+  border-radius: 8px;
+  transition: all 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.method-selector-group:hover {
+  background: rgba(34, 197, 94, 0.10);
+  border-color: rgba(34, 197, 94, 0.25);
+}
+
+.method-selector-group:focus-within {
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.35);
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.15);
+}
+
+.method-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: rgba(240, 253, 244, 0.65);
+  text-transform: uppercase;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.method-select {
+  flex: 1;
+  min-width: 140px;
+  padding: 6px 8px;
+  background: rgba(2, 10, 2, 0.8);
+  border: 1px solid rgba(34, 197, 94, 0.20);
+  border-radius: 6px;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 220ms cubic-bezier(0.4, 0, 0.2, 1);
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%2322c55e' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 6px center;
+  padding-right: 24px;
+}
+
+.method-select:hover {
+  border-color: rgba(34, 197, 94, 0.35);
+  background-color: rgba(2, 10, 2, 0.95);
+}
+
+.method-select:focus {
+  outline: none;
+  border-color: var(--accent);
+  background-color: rgba(2, 10, 2, 0.95);
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+}
+
+.method-select option {
+  background: #020a02;
+  color: var(--text);
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.method-select option:hover {
+  background: rgba(34, 197, 94, 0.20);
+  color: var(--accent);
+}
+
+.method-select option:checked {
+  background: rgba(34, 197, 94, 0.30);
+  color: var(--accent);
+}
+
+/* Method indicator badge (optional visual feedback) */
+.method-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.method-indicator.visual_edit {
+  background: rgba(34, 197, 94, 0.15);
+  border-color: rgba(34, 197, 94, 0.35);
+  color: #22c55e;
+}
+
+.method-indicator.seo_fix {
+  background: rgba(168, 85, 247, 0.12);
+  border-color: rgba(168, 85, 247, 0.25);
+  color: #a855f7;
+}
+
+.method-indicator.fix_error {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: rgba(239, 68, 68, 0.25);
+  color: #ef4444;
+}
+
+.method-indicator.auto {
+  background: rgba(100, 116, 139, 0.12);
+  border-color: rgba(100, 116, 139, 0.25);
+  color: #64748b;
+}
+
+/* Responsive adjustments */
+.ultrax-method-runtime-status {
+  position: absolute; left: auto; right: 0; bottom: calc(100% + 8px); z-index: 20;
+  box-sizing: border-box;
+  width: min(286px, calc(100vw - var(--sidebar-w, 52px) - 24px));
+  max-width: calc(100vw - var(--sidebar-w, 52px) - 24px);
+  min-width: 0;
+  margin: 0; padding: 10px 12px; border-radius: 11px;
+  display: grid; grid-template-columns: 9px minmax(0,1fr); align-items: center; gap: 9px;
+  text-align: left; overflow-wrap: anywhere; white-space: normal;
+}
+.ultrax-status-dot{width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+.ultrax-status-copy{min-width:0;display:grid;gap:2px}
+.ultrax-status-copy strong{max-width:100%;color:#f8fafc;font-size:10px;font-weight:850;line-height:1.2;letter-spacing:.055em;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.ultrax-status-copy small{max-width:100%;color:rgba(226,232,240,.68);font-size:9px;font-weight:600;line-height:1.35;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.ultrax-method-runtime-status.is-selected{color:#a78bfa;background:linear-gradient(135deg,rgba(76,29,149,.94),rgba(15,8,29,.97));border:1px solid rgba(167,139,250,.42);box-shadow:0 10px 28px rgba(0,0,0,.34),0 0 18px rgba(124,58,237,.13)}
+.ultrax-method-runtime-status.is-success{color:#4ade80;background:linear-gradient(135deg,rgba(20,83,45,.92),rgba(5,22,14,.97));border:1px solid rgba(74,222,128,.45);box-shadow:0 10px 28px rgba(0,0,0,.34),0 0 18px rgba(34,197,94,.13)}
+.ultrax-method-runtime-status.is-error{color:#fb7185;background:linear-gradient(135deg,rgba(127,29,29,.92),rgba(31,7,12,.97));border:1px solid rgba(251,113,133,.4)}
+.ultrax-method-runtime-status.is-blocked{color:#fbbf24;background:linear-gradient(135deg,rgba(120,53,15,.95),rgba(30,13,4,.98));border:1px solid rgba(251,191,36,.5);box-shadow:0 10px 28px rgba(0,0,0,.36),0 0 18px rgba(245,158,11,.14)}
+.ultrax-method-runtime-status.is-warning{color:#fb923c;background:linear-gradient(135deg,rgba(124,45,18,.95),rgba(31,12,5,.98));border:1px solid rgba(251,146,60,.55);box-shadow:0 10px 28px rgba(0,0,0,.36),0 0 20px rgba(249,115,22,.18)}
+
+@media (max-width: 600px) {
+  .ultrax-method-runtime-status {
+    width: min(250px, calc(100vw - var(--sidebar-w, 52px) - 24px));
+    max-width: calc(100vw - var(--sidebar-w, 52px) - 24px);
+    padding: 9px 10px;
+  }
+
+  .method-selector-group {
+    flex-direction: column;
+    gap: 4px;
+    padding: 4px 8px;
+  }
+
+  .method-select {
+    min-width: 100%;
+    font-size: 11px;
+  }
+
+  .method-label {
+    font-size: 10px;
+  }
+}
+
+/* Premium branded selector */
+.method-selector-group{padding:6px 8px;background:linear-gradient(135deg,rgba(35,14,55,.94),rgba(8,5,15,.96));border-color:rgba(192,132,252,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.035)}
+.method-selector-group:hover,.method-selector-group:focus-within{background:linear-gradient(135deg,rgba(49,18,76,.96),rgba(10,6,19,.98));border-color:rgba(216,180,254,.48);box-shadow:0 0 16px rgba(168,85,247,.12)}
+.method-label{color:rgba(233,213,255,.68);font-size:9px;font-weight:850;letter-spacing:.12em}
+.method-select{min-width:158px;background-color:rgba(3,2,8,.88);border-color:rgba(192,132,252,.28);color:#f5f3ff;font-size:11px;font-weight:750;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23c084fc' d='M1 1l5 5 5-5'/%3E%3C/svg%3E")}
+.method-select:hover,.method-select:focus{border-color:rgba(216,180,254,.62);background-color:rgba(8,3,15,.98);box-shadow:0 0 0 3px rgba(168,85,247,.12)}
+.method-select option{background:#09030f;color:#f5f3ff}

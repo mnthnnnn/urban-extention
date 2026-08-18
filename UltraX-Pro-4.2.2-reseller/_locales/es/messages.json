@@ -1,0 +1,20 @@
+{
+  "appName": { "message": "UltraX - Pro - 4.2" },
+  "appDescription": { "message": "Asistente premium UltraX para proyectos en Lovable." },
+  "actionTitle": { "message": "Abrir UltraX - Pro - 4.2" },
+  "secureSessionFailed": { "message": "No se pudo iniciar una sesión segura." },
+  "emptyMessage": { "message": "Mensaje vacío." },
+  "projectTabMissing": { "message": "No se encontró la pestaña del proyecto de Lovable." },
+  "sendButtonMissing": { "message": "No se encontró el botón de envío en la página." },
+  "publishButtonMissing": { "message": "No se encontró el botón de publicación." },
+  "downloadButtonMissing": { "message": "No se encontró el botón de descarga." },
+  "resetButtonMissing": { "message": "No se encontró el botón de restablecimiento." },
+  "suggestionsButtonMissing": { "message": "No se encontró el botón de sugerencias." },
+  "microphonePageTitle": { "message": "UltraX — Autorizar micrófono" },
+  "microphoneEyebrow": { "message": "AUTORIZACIÓN SEGURA" },
+  "microphoneTitle": { "message": "Permitir micrófono" },
+  "microphoneDescription": { "message": "UltraX usa el micrófono solo durante el dictado para convertir tu voz en texto." },
+  "microphoneInstruction": { "message": "Haz clic abajo y elige Permitir en el aviso de Chrome." },
+  "microphoneAllow": { "message": "Permitir micrófono" },
+  "microphonePrivacy": { "message": "La extensión no almacena el audio." }
+}

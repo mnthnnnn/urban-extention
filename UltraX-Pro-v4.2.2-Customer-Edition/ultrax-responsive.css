@@ -1,0 +1,53 @@
+html, body, #app, .screen, .panel-layout { max-width: 100%; max-height: 100%; }
+.main-area, .chat-area, .input-footer, .input-top-row, .input-row { min-width: 0; }
+.input-footer { width: 100%; overflow: visible; }
+.input-top-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.method-selector-group { min-width: 0; max-width: 100%; }
+.method-select { width: 100%; max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+.btn-ai-optimize { min-width: 0; max-width: 100%; justify-content: center; line-height: 1.2; text-align: center; white-space: normal; }
+.btn-ai-optimize.is-loading { pointer-events: none; opacity: .75; }
+.btn-ai-optimize.is-loading .ai-spark { animation: .7s linear infinite spin; }
+.btn-ai-optimize.is-optimized { border-color: rgba(74,222,128,.58)!important; color: #86efac!important; background: rgba(34,197,94,.12)!important; }
+.msg-input { min-width: 0; max-width: 100%; }
+.ultrax-tutorial-modal { width: min(390px, calc(100vw - 24px)); }
+
+@media (max-width: 460px) {
+  .input-footer { padding: 9px 10px 7px; }
+  .input-top-row { grid-template-columns: minmax(0, 1fr) minmax(110px, .72fr); }
+  .input-label { grid-column: 1 / -1; }
+  .method-selector-group { width: 100%; }
+  .ultrax-method-runtime-status { left: 0; right: auto; width: 100%; max-width: 100%; }
+  .btn-ai-optimize { width: 100%; height: 100%; min-height: 42px; padding: 6px 8px; font-size: 10px; }
+  .method-select { font-size: 10px; }
+  .input-row { gap: 5px; padding: 7px 8px; }
+  .input-icon-btn { width: 27px; height: 29px; }
+  .btn-send { width: 32px; height: 32px; }
+}
+
+@media (max-width: 330px) {
+  :root { --sidebar-w: 44px; }
+  .sidebar { padding-block: 6px; }
+  .nav-btn { width: 32px; height: 32px; }
+  .sidebar-logo { width: 26px; height: 26px; }
+  .input-top-row { grid-template-columns: 1fr; }
+  .input-label, .method-selector-group, .btn-ai-optimize { grid-column: 1; }
+  .btn-ai-optimize { min-height: 34px; }
+  .input-icon-btn { width: 25px; }
+  .mic-status { max-width: calc(100vw - var(--sidebar-w) - 20px); }
+}
+
+@media (max-height: 720px) {
+  .hero-section { height: 88px; }
+  .panel-king-animated { top: -44px; }
+  .sidebar-nav { gap: 0; padding-block: 4px; }
+  .nav-btn { height: 32px; }
+  .context-bar { padding-block: 4px; }
+  .chat-area { padding-block: 8px; }
+}
+
+@media (max-height: 560px) {
+  .hero-section { display: none; }
+  .panel-header { position: relative; }
+  .footer-powered { display: none; }
+  .input-footer { padding-bottom: 5px; }
+}

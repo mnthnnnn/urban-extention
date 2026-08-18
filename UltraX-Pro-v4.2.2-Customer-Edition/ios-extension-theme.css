@@ -1,0 +1,613 @@
+/* ==========================================================================
+   UltraX Pro • iOS Apple Design System Extension Theme
+   ========================================================================== */
+
+:root {
+  --bg: #0a0e17 !important;
+  --bg-2: #0f1523 !important;
+  --bg-3: #161e31 !important;
+  --bg-card: rgba(18, 26, 43, 0.75) !important;
+  --bg-input: rgba(10, 15, 26, 0.7) !important;
+  --surface: rgba(22, 30, 49, 0.8) !important;
+  --border: rgba(255, 255, 255, 0.08) !important;
+  --border-h: rgba(10, 132, 255, 0.35) !important;
+  --accent: #0a84ff !important;
+  --accent-dim: rgba(10, 132, 255, 0.14) !important;
+  --accent-glow: rgba(10, 132, 255, 0.3) !important;
+  --text: #f5f5f7 !important;
+  --text-dim: #9aa0a6 !important;
+  --text-muted: #64748b !important;
+  --danger: #ff453a !important;
+  --warn: #ffd60a !important;
+  --success: #30d158 !important;
+  --radius: 12px !important;
+  --radius-sm: 8px !important;
+  --radius-lg: 18px !important;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", sans-serif !important;
+}
+
+/* Remove / Disable Intro Animation completely */
+#ultrax-intro,
+.ultrax-intro,
+.intro-cinematic-frame,
+.intro-king-sprite,
+.intro-impact,
+.intro-ground {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+body, html {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+  font-family: var(--font) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* -------------------------------------------------------------
+   Activation Screen (iOS Style)
+   ------------------------------------------------------------- */
+.license-page {
+  background: radial-gradient(circle at 50% 10%, rgba(10, 132, 255, 0.08) 0%, transparent 60%), #0a0e17 !important;
+  padding: 0 0 20px !important;
+}
+
+.license-topbar {
+  background: rgba(10, 14, 23, 0.82) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid var(--border) !important;
+  padding: 12px 18px !important;
+}
+
+.topbar-name {
+  font-family: var(--font) !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  color: #fff !important;
+  animation: none !important;
+}
+
+.topbar-badge {
+  background: rgba(10, 132, 255, 0.12) !important;
+  border: 1px solid rgba(10, 132, 255, 0.28) !important;
+  color: var(--accent) !important;
+  font-weight: 700 !important;
+  font-size: 10px !important;
+  border-radius: 999px !important;
+  padding: 3px 9px !important;
+  animation: none !important;
+}
+
+.license-hero {
+  height: 140px !important;
+}
+
+.license-hero .hero-glow {
+  background: linear-gradient(to bottom, transparent 30%, rgba(10, 14, 23, 0.7) 70%, #0a0e17 100%) !important;
+}
+
+.hero-access-chip {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border: 1px solid var(--border) !important;
+  backdrop-filter: blur(12px) !important;
+  color: var(--text-dim) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+}
+
+.license-card {
+  background: rgba(18, 26, 43, 0.85) !important;
+  backdrop-filter: blur(25px) !important;
+  -webkit-backdrop-filter: blur(25px) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55) !important;
+  padding: 22px !important;
+}
+
+.card-title {
+  color: #fff !important;
+  font-weight: 600 !important;
+}
+
+.card-title strong {
+  color: var(--accent) !important;
+}
+
+.premium-badge {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+  background: rgba(10, 132, 255, 0.08) !important;
+  font-size: 9.5px !important;
+  font-weight: 800 !important;
+  border-radius: 999px !important;
+}
+
+.license-welcome .license-eyebrow {
+  color: var(--accent) !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+}
+
+.license-welcome h2 {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+}
+
+.license-welcome p {
+  color: var(--text-dim) !important;
+  font-size: 12px !important;
+}
+
+.license-field-label {
+  color: var(--text-dim) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+}
+
+.license-input-wrap {
+  background: var(--bg-input) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+  transition: all 0.2s ease !important;
+}
+
+.license-input-wrap:focus-within {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.25) !important;
+}
+
+.license-input {
+  color: #ffffff !important;
+  font-family: "JetBrains Mono", "SF Mono", monospace !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  caret-color: var(--accent) !important;
+}
+
+.btn-activate {
+  background: linear-gradient(135deg, #0a84ff, #0066cc) !important;
+  border: none !important;
+  color: #ffffff !important;
+  border-radius: var(--radius) !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 16px rgba(10, 132, 255, 0.35) !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.btn-activate:hover:not(:disabled) {
+  background: linear-gradient(135deg, #1f8eff, #0a84ff) !important;
+  box-shadow: 0 6px 22px rgba(10, 132, 255, 0.5) !important;
+  transform: translateY(-1px) !important;
+}
+
+.btn-activate:active:not(:disabled) {
+  transform: scale(0.98) !important;
+}
+
+/* -------------------------------------------------------------
+   Main Panel Layout (iOS Style)
+   ------------------------------------------------------------- */
+.panel-layout {
+  background: #0a0e17 !important;
+}
+
+.sidebar {
+  background: rgba(11, 15, 24, 0.95) !important;
+  backdrop-filter: blur(20px) !important;
+  border-right: 1px solid var(--border) !important;
+}
+
+.sidebar-top, .sidebar-bottom {
+  border-color: var(--border) !important;
+}
+
+.nav-btn {
+  border-radius: 10px !important;
+  color: var(--text-muted) !important;
+  transition: all 0.2s ease !important;
+}
+
+.nav-btn:hover {
+  color: #fff !important;
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: transparent !important;
+}
+
+.nav-btn.active {
+  color: #fff !important;
+  background: rgba(10, 132, 255, 0.18) !important;
+  border-color: rgba(10, 132, 255, 0.4) !important;
+  box-shadow: 0 0 12px rgba(10, 132, 255, 0.25) !important;
+}
+
+.panel-header {
+  background: rgba(11, 16, 26, 0.88) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.header-title strong {
+  color: var(--accent) !important;
+}
+
+.access-badge {
+  background: rgba(48, 209, 88, 0.12) !important;
+  border: 1px solid rgba(48, 209, 88, 0.25) !important;
+  color: var(--success) !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+}
+
+.context-bar {
+  background: rgba(10, 132, 255, 0.03) !important;
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.ctx-item {
+  color: var(--accent) !important;
+}
+
+/* Chat Bubbles (Apple Style) */
+.msg-bubble.user {
+  background: linear-gradient(135deg, #0a84ff, #0071e3) !important;
+  border: none !important;
+  color: #ffffff !important;
+  border-radius: 16px 16px 4px 16px !important;
+  box-shadow: 0 4px 14px rgba(10, 132, 255, 0.2) !important;
+}
+
+.msg-bubble.bot {
+  background: rgba(22, 30, 48, 0.85) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+  border-radius: 16px 16px 16px 4px !important;
+}
+
+.input-footer {
+  background: rgba(11, 16, 26, 0.95) !important;
+  backdrop-filter: blur(20px) !important;
+  border-top: 1px solid var(--border) !important;
+}
+
+.input-row {
+  background: var(--bg-input) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 14px !important;
+  transition: all 0.2s ease !important;
+}
+
+.input-row:focus-within {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.2) !important;
+}
+
+.btn-send {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  box-shadow: 0 2px 8px rgba(10, 132, 255, 0.35) !important;
+}
+
+.btn-send:hover:not(:disabled) {
+  box-shadow: 0 4px 14px rgba(10, 132, 255, 0.5) !important;
+  transform: scale(1.04) !important;
+}
+
+.btn-ai-optimize {
+  background: rgba(10, 132, 255, 0.1) !important;
+  border-color: rgba(10, 132, 255, 0.25) !important;
+  color: var(--accent) !important;
+}
+
+.sidebar-drawer {
+  background: rgba(11, 16, 26, 0.96) !important;
+  backdrop-filter: blur(25px) !important;
+}
+
+.sidebar-drawer-header {
+  border-bottom: 1px solid var(--border) !important;
+}
+
+.drawer-card {
+  background: rgba(22, 30, 48, 0.7) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+}
+
+/* Toast Notifications */
+.toast.success {
+  background: rgba(18, 26, 43, 0.95) !important;
+  border: 1px solid rgba(48, 209, 88, 0.3) !important;
+  color: var(--success) !important;
+  border-radius: 999px !important;
+}
+
+.toast.error {
+  background: rgba(18, 26, 43, 0.95) !important;
+  border: 1px solid rgba(255, 69, 58, 0.3) !important;
+  color: var(--danger) !important;
+  border-radius: 999px !important;
+}
+
+/* -------------------------------------------------------------
+   ULTRAX LICENSE EXPIRY WARNING MODAL (iOS Style)
+   ------------------------------------------------------------- */
+.ultrax-expiry-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: rgba(5, 8, 15, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: expiryFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes expiryFadeIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.ultrax-expiry-modal-box {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 30px rgba(245, 158, 11, 0.15);
+}
+
+.btn-expiry-close-icon {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  color: #94a3b8;
+  font-size: 20px;
+  line-height: 1;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.btn-expiry-close-icon:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.expiry-glow-ring {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1.5px solid rgba(245, 158, 11, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.25);
+  animation: expiryPulseRing 2s infinite ease-in-out;
+}
+
+.expiry-glow-ring.critical {
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(239, 68, 68, 0.5);
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.35);
+  animation: expiryPulseRingCritical 1.2s infinite ease-in-out;
+}
+
+@keyframes expiryPulseRing {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 16px rgba(245, 158, 11, 0.25); }
+  50% { transform: scale(1.06); box-shadow: 0 0 28px rgba(245, 158, 11, 0.45); }
+}
+
+@keyframes expiryPulseRingCritical {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(239, 68, 68, 0.35); }
+  50% { transform: scale(1.09); box-shadow: 0 0 35px rgba(239, 68, 68, 0.65); }
+}
+
+.expiry-modal-icon {
+  font-size: 26px;
+}
+
+.expiry-urgency-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.16);
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  margin-bottom: 8px;
+}
+
+.expiry-modal-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #f8fafc;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.expiry-modal-desc {
+  font-size: 12.5px;
+  color: #94a3b8;
+  line-height: 1.45;
+  margin: 0 0 16px;
+}
+
+.expiry-countdown-card {
+  background: rgba(10, 15, 28, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+
+.countdown-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 0.6px;
+  margin-bottom: 2px;
+}
+
+.countdown-timer {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 24px;
+  font-weight: 800;
+  color: #fbbf24;
+  letter-spacing: 1px;
+}
+
+.countdown-timer.critical {
+  color: #f87171;
+  animation: textFlicker 1s infinite alternate;
+}
+
+.expiry-key-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin-bottom: 18px;
+}
+
+.key-pill-label {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.key-pill-code {
+  font-family: monospace;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #38bdf8;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn-copy-key-pill {
+  background: rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  color: #38bdf8;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-copy-key-pill:hover {
+  background: rgba(56, 189, 248, 0.25);
+  color: #fff;
+}
+
+.expiry-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-expiry-whatsapp {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  color: #ffffff;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+  transition: all 0.2s ease;
+}
+
+.btn-expiry-whatsapp:hover {
+  background: linear-gradient(135deg, #2ae06d, #149a8b);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.5);
+}
+
+.btn-expiry-whatsapp:active {
+  transform: scale(0.98);
+}
+
+.btn-expiry-dismiss {
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #94a3b8;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-expiry-dismiss:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #f1f5f9;
+}
+
+.access-badge.expiry-warning {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border: 1px solid rgba(245, 158, 11, 0.4) !important;
+  color: #fbbf24 !important;
+  cursor: pointer;
+  animation: badgePulseAmber 2s infinite ease-in-out;
+}
+
+.access-badge.expiry-critical {
+  background: rgba(239, 68, 68, 0.2) !important;
+  border: 1px solid rgba(239, 68, 68, 0.5) !important;
+  color: #f87171 !important;
+  cursor: pointer;
+  animation: badgePulseRed 1.2s infinite ease-in-out;
+}
+
+@keyframes badgePulseAmber {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+  50% { box-shadow: 0 0 10px rgba(245, 158, 11, 0.4); }
+}
+
+@keyframes badgePulseRed {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+  50% { box-shadow: 0 0 12px rgba(239, 68, 68, 0.6); }
+}
+

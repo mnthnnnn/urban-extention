@@ -1,0 +1,32 @@
+.ultrax-direct-user-message {
+  display: grid;
+  gap: 7px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.ultrax-direct-message-files {
+  max-width: 100%;
+  color: #cdb6dc;
+  font-size: 11px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.ultrax-direct-delivery {
+  align-self: flex-end;
+  max-width: 86%;
+  margin-top: -4px;
+  padding: 7px 10px;
+  border: 1px solid rgba(157, 78, 221, 0.3);
+  border-radius: 10px;
+  background: rgba(14, 10, 18, 0.92);
+  color: #bda9c8;
+  font-size: 11px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.ultrax-direct-delivery.is-sending { border-color: rgba(255, 193, 7, 0.38); color: #ffd35c; }
+.ultrax-direct-delivery.is-success { border-color: rgba(43, 213, 118, 0.4); color: #67e8a0; }
+.ultrax-direct-delivery.is-error { border-color: rgba(255, 77, 99, 0.48); color: #ff7d8d; }
